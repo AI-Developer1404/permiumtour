@@ -1,0 +1,7 @@
+{
+  "name": "Premium Small-Group Tours",
+  "description": "High-end boutique travel agency offering intimate, flexible, and personal tours from Amsterdam for small groups.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

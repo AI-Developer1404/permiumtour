@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-accent-cyan: #00F0FF;
+  --color-accent-blue: #0057FF;
+  --color-accent-purple: #8A2BE2;
+  --color-surface-dark: #0A0A0B;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-accent-cyan selection:text-surface-dark;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-white/60 backdrop-blur-2xl border border-white/80 shadow-[0_8px_32px_0_rgba(0,87,255,0.05)];
+  }
+  
+  .glass-dark {
+    @apply bg-surface-dark/40 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)];
+  }
+  
+  .text-gradient-vibrant {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-accent-blue via-accent-cyan to-accent-purple;
+  }
+
+  .btn-futuristic {
+    @apply relative overflow-hidden bg-surface-dark text-white transition-all duration-500 hover:shadow-[0_0_24px_rgba(0,240,255,0.4)] hover:-translate-y-1;
+  }
+}
+
+@keyframes beam {
+  0% { transform: translateY(-100%) translateX(-50%) rotate(35deg); opacity: 0; }
+  50% { opacity: 0.3; }
+  100% { transform: translateY(200%) translateX(50%) rotate(35deg); opacity: 0; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-beam {
+  animation: beam 10s infinite linear;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.bg-animated-mesh {
+  background: radial-gradient(circle at 0% 0%, rgba(0, 240, 255, 0.12) 0%, transparent 40%),
+              radial-gradient(circle at 100% 0%, rgba(138, 43, 226, 0.12) 0%, transparent 40%),
+              radial-gradient(circle at 100% 100%, rgba(0, 87, 255, 0.12) 0%, transparent 40%),
+              radial-gradient(circle at 0% 100%, rgba(248, 250, 252, 1) 0%, transparent 50%);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+  background-color: #f8fafc;
+}

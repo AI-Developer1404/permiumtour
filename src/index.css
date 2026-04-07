@@ -1,50 +1,46 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Outfit", sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
   
-  --color-accent-cyan: #00F0FF;
-  --color-accent-blue: #0057FF;
-  --color-accent-purple: #8A2BE2;
-  --color-surface-dark: #0A0A0B;
+  --color-primary: #0EA5E9;
+  --color-secondary: #38BDF8;
+  --color-cta: #F97316;
+  --color-cta-hover: #EA580C;
+  --color-bg: #F0F9FF;
+  --color-text-main: #0C4A6E;
+  
+  --color-surface-dark: #082F49;
 }
 
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-900 antialiased selection:bg-accent-cyan selection:text-surface-dark;
+    @apply bg-bg text-text-main antialiased selection:bg-primary selection:text-white;
   }
 }
 
 @layer utilities {
   .glass-effect {
-    @apply bg-white/60 backdrop-blur-2xl border border-white/80 shadow-[0_8px_32px_0_rgba(0,87,255,0.05)];
+    @apply bg-white/70 backdrop-blur-2xl border border-white/80 shadow-[0_8px_32px_0_rgba(14,165,233,0.1)];
   }
   
   .glass-dark {
-    @apply bg-surface-dark/40 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)];
+    @apply bg-surface-dark/80 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)];
   }
   
   .text-gradient-vibrant {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-accent-blue via-accent-cyan to-accent-purple;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-secondary;
   }
 
-  .btn-futuristic {
-    @apply relative overflow-hidden bg-surface-dark text-white transition-all duration-500 hover:shadow-[0_0_24px_rgba(0,240,255,0.4)] hover:-translate-y-1;
+  .btn-primary {
+    @apply relative overflow-hidden bg-cta text-white transition-all duration-300 hover:bg-cta-hover hover:-translate-y-1 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta cursor-pointer;
   }
-}
 
-@keyframes beam {
-  0% { transform: translateY(-100%) translateX(-50%) rotate(35deg); opacity: 0; }
-  50% { opacity: 0.3; }
-  100% { transform: translateY(200%) translateX(50%) rotate(35deg); opacity: 0; }
-}
-
-@keyframes gradient-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  .btn-outline {
+    @apply relative overflow-hidden bg-transparent border-2 border-primary text-primary transition-all duration-300 hover:bg-primary hover:text-white hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary cursor-pointer;
+  }
 }
 
 @keyframes float {
@@ -53,20 +49,33 @@
   100% { transform: translateY(0px); }
 }
 
-.animate-beam {
-  animation: beam 10s infinite linear;
+@keyframes gradient-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .animate-float {
   animation: float 6s ease-in-out infinite;
 }
 
-.bg-animated-mesh {
-  background: radial-gradient(circle at 0% 0%, rgba(0, 240, 255, 0.12) 0%, transparent 40%),
-              radial-gradient(circle at 100% 0%, rgba(138, 43, 226, 0.12) 0%, transparent 40%),
-              radial-gradient(circle at 100% 100%, rgba(0, 87, 255, 0.12) 0%, transparent 40%),
-              radial-gradient(circle at 0% 100%, rgba(248, 250, 252, 1) 0%, transparent 50%);
+.bg-aurora {
+  background: 
+    radial-gradient(100% 100% at 0% 0%, rgba(14, 165, 233, 0.15) 0%, transparent 50%),
+    radial-gradient(100% 100% at 100% 0%, rgba(56, 189, 248, 0.15) 0%, transparent 50%),
+    radial-gradient(100% 100% at 100% 100%, rgba(2, 132, 199, 0.1) 0%, transparent 50%),
+    radial-gradient(100% 100% at 0% 100%, #F0F9FF 0%, transparent 50%);
   background-size: 200% 200%;
-  animation: gradient-shift 15s ease infinite;
-  background-color: #f8fafc;
+  animation: gradient-flow 15s ease infinite;
+  background-color: #F0F9FF;
+}
+
+.bg-aurora-dark {
+  background: 
+    radial-gradient(100% 100% at 0% 0%, rgba(14, 165, 233, 0.3) 0%, transparent 50%),
+    radial-gradient(100% 100% at 100% 0%, rgba(56, 189, 248, 0.2) 0%, transparent 50%),
+    radial-gradient(100% 100% at 100% 100%, #082F49 0%, transparent 50%);
+  background-size: 200% 200%;
+  animation: gradient-flow 15s ease infinite;
+  background-color: #082F49;
 }

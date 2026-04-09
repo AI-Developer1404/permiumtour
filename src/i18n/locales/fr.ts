@@ -1,14 +1,24 @@
 export const fr = {
   global: {
     nav: {
+      home: 'Accueil',
       tours: 'Tours',
       why_us: 'Pourquoi Nous',
       routes: 'Itinéraires',
       reviews: 'Avis',
       book_now: 'Réserver',
+      aboutUs: 'À propos',
     },
     footer: {
       copyright: '© 2026 Premium Small-Group Tours. Tous droits réservés.'
+    },
+    selection_modal: {
+      badge: 'Réservé pour Vous',
+      title: 'Choisissez Votre ',
+      title_italic: 'Voyage',
+      guests_suffix: 'invités',
+      trust_badge: 'Approuvé par plus de 1 200 clients satisfaits',
+      footer_notice: 'Tous les circuits incluent le confort Premium & \n Prise en charge à l\'hôtel garantie',
     },
     booking: {
       duration: 'Durée',
@@ -31,7 +41,20 @@ export const fr = {
       total: 'Prix Total',
       required_fields: 'Veuillez remplir tous les champs.',
       book_now: 'Réserver',
-      add_to_cart: 'Ajouter'
+      add_to_cart: 'Ajouter',
+      full_name: 'Nom Complet',
+      email_address: 'Adresse E-mail',
+      phone_number: 'Numéro de Téléphone',
+      special_requests: 'Demandes Spéciales',
+      optional: '(optionnel)',
+      required: '*',
+      processing: 'Traitement...',
+      success_title: 'Demande de Réservation Envoyée !',
+      success_message: 'Merci, {name} ! Nous confirmerons votre place et vous enverrons un e-mail à {email} dans les 24 heures.',
+      ref_label: 'Votre Référence de Réservation',
+      ref_save: 'Enregistrez cette référence pour vos dossiers.',
+      back_to_site: 'Retour au Site',
+      free_charge: 'Gratuit',
     }
   },
   pages: {
@@ -46,9 +69,9 @@ export const fr = {
       values_title: 'La différence est dans les détails.',
       values_desc: 'Le voyage doit être personnel.',
       value_1_title: 'Groupes Intimes',
-      value_1_desc: '8-16 invités.',
-      value_2_title: 'Confort Premium',
-      value_2_desc: 'Autocars modernes.',
+      value_1_desc: 'Limité à 8-16 invités.',
+      value_2_title: 'Accueil à l\'Hôtel',
+      value_2_desc: 'Nous vous récupérons directement à votre hôtel pour votre confort.',
       value_3_title: 'Service Personnalisé',
       value_3_desc: 'Guides experts.',
       tours_subtitle: 'Nos Expériences',
@@ -79,9 +102,69 @@ export const fr = {
       social_prompt: 'Suivez-nous @PremiumToursAMS',
       cta_title_1: 'Prêt pour un ',
       cta_title_2: 'voyage inoubliable?',
-      cta_desc: 'Rejoignez nos petits groupes.',
-      cta_btn_book: 'Réservez',
-      cta_btn_private: 'Privé'
+      cta_desc: 'Découvrez la beauté cachée des Pays-Bas avec un confort ultime.',
+      cta_btn_book: 'Réservez Votre Tour',
+      cta_btn_private: 'Demandez Itinéraire Privé'
+    },
+    tours: {
+      hero_badge: 'Expériences Boutique',
+      hero_title: 'Nos ',
+      hero_title_italic: 'Voyages',
+      hero_desc: 'Découvrez notre sélection soigneusement organisée de circuits premium en petits groupes. Tous les voyages incluent une prise en charge garantie à l\'hôtel et un confort inégalé.',
+      card_guests: '8-16 Invités',
+      card_pickup: 'Prise en Charge',
+      btn_check: 'Vérifier la Disponibilité',
+    },
+    about: {
+      hero_badge: 'Notre Histoire',
+      hero_title: 'À Propos de ',
+      hero_title_italic: 'Nous',
+      hero_desc: 'Nous nous consacrons à offrir les tours les plus exclusifs et personnels des Pays-Bas. Échappez aux bus bondés et vivez le pays réel.',
+      stats_guests: 'Clients Heureux',
+      stats_rating: 'Note Moyenne',
+      stats_tours: 'Tours Uniques',
+      stats_group: 'Groupe Max',
+      mission_badge: 'Notre Mission',
+      mission_desc: 'Voyager doit être intime, flexible et profondément personnel.',
+      mission_title: 'Une expérience qui ressemble à ',
+      mission_title_italic: 'un voyage entre amis.',
+      mission_p1: 'Notre voyage a commencé avec une conviction simple : le voyage doit être intime, flexible et personnel. C\'est pourquoi nous limitons nos groupes à 8-16 invités.',
+      mission_p2: 'Que vous exploriez des moulins emblématiques ou des cités historiques, nous créons une expérience qui dépasse les sentiers battus.',
+      features_guides: 'Guides Experts',
+      features_groups: 'Petits Groupes',
+      features_comfort: 'Confort Premium',
+      features_rating: '4.9 Note',
+      milestones: [
+        { year: '2019', title: 'Fondée à Amsterdam', desc: 'Début avec un van et la passion de montrer la Hollande cachée.' },
+        { year: '2021', title: '3 Itinéraires', desc: 'Ajout des tours Châteaux et Keukenhof suite à une forte demande.' },
+        { year: '2024', title: '1,200+ Clients Heureux', desc: 'Note moyenne de 4.9★ sur toutes les plateformes.' },
+      ],
+      team_badge: 'L\'Équipe',
+      team_title: 'Rencontrez les ',
+      team_title_italic: 'Gens',
+      team_members: [
+        { name: 'Liam van der Berg', role: 'Fondateur & Guide Principal', bio: 'Né à Amsterdam, il explore l\'histoire hollandaise depuis 15 ans.' },
+        { name: 'Sophie Janssen', role: 'Guide Senior', bio: 'Historienne passionnée par le commerce des tulipes.' },
+        { name: 'Marco de Vries', role: 'Expérience Client', bio: 'Marco s\'assure que chaque contact soit premium et personnel.' },
+      ],
+      contact_badge: 'Contact',
+      contact_title: 'Nous aimerions ',
+      contact_title_italic: 'vous entendre.',
+      contact_desc: 'Des questions sur nos tours ? Envoyez-nous un message.',
+      contact_phone: 'Téléphone',
+      contact_email: 'Email',
+      contact_office: 'Bureau',
+      contact_success_title: 'Message Envoyé !',
+      contact_success_desc: 'Nous vous répondrons sous 24 heures.',
+      contact_form_name: 'Nom',
+      contact_form_name_placeholder: 'Votre nom',
+      contact_form_email: 'Email',
+      contact_form_email_placeholder: 'vous@exemple.com',
+      contact_form_message: 'Message',
+      contact_form_message_placeholder: 'Comment pouvons-nous vous aider ?',
+      contact_form_submit: 'Envoyer Message',
+      pickup_title: 'Adresse de Prise en Charge',
+      pickup_placeholder: 'Nom ou adresse de votre hôtel'
     }
   },
   tours: {
@@ -90,36 +173,51 @@ export const fr = {
       description: 'Zaanse Schans, Edam... Moulins et fromage.',
       tag: 'Plus Populaire',
       duration_val: '6.5h',
-      guide_val: 'Direct / Audio',
+      guide_val: 'Guide Direct',
       cancellation_val: 'Gratuit < 24h',
       intro: 'Découvrez la Hollande.',
-      highlights: ['Moulins', 'Edam', 'Fromage', 'Confort'],
-      included: ['Transport', 'Guide', 'Fromage', 'Taxes'],
-      excluded: ['Repas', 'Hôtel']
+      highlights: [
+        'Prise en charge gratuite à votre hôtel.',
+        'Visitez les moulins historiques de Zaanse Schans.',
+        'Explorez les charmantes rues d\'Edam.',
+        'Dégustation de fromages locaux.'
+      ],
+      included: ['Accueil hôtel', 'Transport luxe', 'Guide expert', 'Dégustation', 'Taxes'],
+      excluded: ['Repas et Pourboires']
     },
     'castles-history': {
       title: 'Châteaux et Histoire',
       description: 'Muiderslot & Kasteel de Haar.',
       tag: 'Tout Compris',
       duration_val: '6h',
-      guide_val: 'Direct',
+      guide_val: 'Guide Direct',
       cancellation_val: 'Gratuit < 24h',
       intro: 'Le passé médiéval.',
-      highlights: ['Accès', 'Jardins', 'Déjeuner', 'Histoire'],
-      included: ['Transport', 'Guide', 'Entrées', 'Repas'],
-      excluded: ['Pourboires', 'Achats']
+      highlights: [
+        'Prise en charge à l\'hôtel incluse.',
+        'Accès coupe-file au château Muiderslot.',
+        'Rondelle guidée de Kasteel de Haar.',
+        'Promenade dans les jardins monumentaux.'
+      ],
+      included: ['Accueil hôtel', 'Transport', 'Entrées', 'Guide historique', 'Déjeuner royal'],
+      excluded: ['Pourboires']
     },
     'seasonal-specials': {
       title: 'Spécial Printemps',
       description: 'Keukenhof',
       tag: 'Mars - Mai',
       duration_val: '5h',
-      guide_val: 'Direct',
+      guide_val: 'Guide Direct',
       cancellation_val: 'Non remboursable',
       intro: 'Des fleurs incroyables.',
-      highlights: ['Keukenhof VIP', 'Champs', 'Photos', 'Histoire'],
-      included: ['Transport', 'Guide', 'Ticket', 'Plan'],
-      excluded: ['Repas', 'Pourboires']
+      highlights: [
+        'Prise en charge à votre hôtel.',
+        'Accès VIP à Keukenhof.',
+        'Explorez des champs de fleurs secrets.',
+        'Découvrez l\'histoire de la tulipomanie.'
+      ],
+      included: ['Accueil hôtel', 'Transport', 'Entrée Keukenhof', 'Guide local', 'Plan'],
+      excluded: ['Repas et Pourboires']
     }
   }
 };

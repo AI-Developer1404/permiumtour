@@ -1,14 +1,24 @@
 export const de = {
   global: {
     nav: {
+      home: 'Start',
       tours: 'Touren',
       why_us: 'Warum Wir',
       routes: 'Routen',
       reviews: 'Bewertungen',
       book_now: 'Buchen',
+      aboutUs: 'Über Uns',
     },
     footer: {
       copyright: '© 2026 Premium Small-Group Tours. Alle Rechte vorbehalten.'
+    },
+    selection_modal: {
+      badge: 'Für Sie Reserviert',
+      title: 'Wählen Sie Ihre ',
+      title_italic: 'Reise',
+      guests_suffix: 'Gäste',
+      trust_badge: 'Über 1.200 zufriedene Gäste',
+      footer_notice: 'Alle Touren inkl. Premium-Komfort & \n garantierter Hotel-Abholung',
     },
     booking: {
       duration: 'Dauer',
@@ -31,7 +41,20 @@ export const de = {
       total: 'Gesamtpreis',
       required_fields: 'Bitte alle Felder ausfüllen.',
       book_now: 'Jetzt Buchen',
-      add_to_cart: 'In den Warenkorb'
+      add_to_cart: 'In den Warenkorb',
+      full_name: 'Vollständiger Name',
+      email_address: 'E-Mail-Adresse',
+      phone_number: 'Telefonnummer',
+      special_requests: 'Besondere Wünsche',
+      optional: '(optional)',
+      required: '*',
+      processing: 'Wird bearbeitet...',
+      success_title: 'Buchungsanfrage Gesendet!',
+      success_message: 'Danke, {name}! Wir bestätigen Ihren Platz und senden Ihnen innerhalb von 24 Stunden eine E-Mail an {email}.',
+      ref_label: 'Ihre Buchungsreferenz',
+      ref_save: 'Bewahren Sie diese Referenz für Ihre Unterlagen auf.',
+      back_to_site: 'Zurück zur Website',
+      free_charge: 'Kostenlos',
     }
   },
   pages: {
@@ -44,11 +67,11 @@ export const de = {
       hero_btn_custom: 'Private Touren',
       values_subtitle: 'Unsere Werte',
       values_title: 'Die Details machen den Unterschied.',
-      values_desc: 'Reisen sollte persönlich sein.',
+      values_desc: 'Reisen sollte persönlich sein. Unsere kleinen Gruppen besuchen Orte, die große Busse nicht erreichen können.',
       value_1_title: 'Kleine Gruppen',
-      value_1_desc: 'Max 8-16 Personen.',
-      value_2_title: 'Hoher Komfort',
-      value_2_desc: 'Reise in Luxusbussen.',
+      value_1_desc: 'Max 8-16 Personen. Keine überfüllten Busse, nur eine gemeinsame Reise mit Gleichgesinnten.',
+      value_2_title: 'Hotel Abholung',
+      value_2_desc: 'Wir holen Sie für Ihren Komfort direkt an Ihrem Hotel ab. Kein Suchen nach Treffpunkten am Morgen.',
       value_3_title: 'Persönlich',
       value_3_desc: 'Unsere lokalen Experten.',
       tours_subtitle: 'Unsere Touren',
@@ -79,9 +102,69 @@ export const de = {
       social_prompt: 'Folge uns @PremiumToursAMS',
       cta_title_1: 'Bereit für etwas ',
       cta_title_2: 'Besonderes?',
-      cta_desc: 'Buche jetzt.',
-      cta_btn_book: 'Jetzt Buchen',
+      cta_desc: 'Entdecken Sie die versteckte Schönheit in vollem Komfort.',
+      cta_btn_book: 'Jetzt Tour Buchen',
       cta_btn_private: 'Private Anfrage'
+    },
+    tours: {
+      hero_badge: 'Boutique Erlebnisse',
+      hero_title: 'Unsere ',
+      hero_title_italic: 'Reisen',
+      hero_desc: 'Entdecken Sie unsere sorgfältig kuratierte Auswahl an Premium-Kleingruppentouren. Alle Reisen beinhalten eine garantierte Hotelabholung und unvergleichlichen Komfort.',
+      card_guests: '8-16 Gäste',
+      card_pickup: 'Hotel-Abholung',
+      btn_check: 'Verfügbarkeit Prüfen',
+    },
+    about: {
+      hero_badge: 'Unsere Geschichte',
+      hero_title: 'Über ',
+      hero_title_italic: 'Uns',
+      hero_desc: 'Wir bieten die exklusivsten und persönlichsten Touren in den Niederlanden an. Erleben Sie das echte Land abseits der Massen.',
+      stats_guests: 'Zufriedene Gäste',
+      stats_rating: 'Durchschnitt',
+      stats_tours: 'Einzigartige Touren',
+      stats_group: 'Max. Gruppe',
+      mission_badge: 'Unsere Mission',
+      mission_desc: 'Reisen sollte intim, flexibel und zutiefst persönlich sein.',
+      mission_title: 'Ein Erlebnis, das sich wie ',
+      mission_title_italic: 'ein Trip mit Freunden anfühlt.',
+      mission_p1: 'Unsere Reise begann mit einem einfachen Glauben: Reisen sollte persönlich sein. Deshalb begrenzen wir unsere Gruppen auf 8-16 Gäste.',
+      mission_p2: 'Wir stellen Erlebnisse zusammen, die weit über die touristischen Pfade hinausgehen.',
+      features_guides: 'Experten Guides',
+      features_groups: 'Kleine Gruppen',
+      features_comfort: 'Premium Komfort',
+      features_rating: '4.9 Rating',
+      milestones: [
+        { year: '2019', title: 'In Amsterdam gegründet', desc: 'Begonnen mit einem Van und Leidenschaft für das wahre Holland.' },
+        { year: '2021', title: '3 Routen', desc: 'Schlösser & Keukenhof Touren nach großer Nachfrage hinzugefügt.' },
+        { year: '2024', title: '1.200+ Gäste', desc: 'Einen Schnitt von 4.9★ auf allen Plattformen erreicht.' },
+      ],
+      team_badge: 'Das Team',
+      team_title: 'Lerne uns ',
+      team_title_italic: 'Kennen',
+      team_members: [
+        { name: 'Liam van der Berg', role: 'Gründer & Guide', bio: 'Geboren in Amsterdam, erkundet er die Geschichte seit 15 Jahren.' },
+        { name: 'Sophie Janssen', role: 'Senior Guide', bio: 'Historikerin und Expertin für den Tulpenhandel.' },
+        { name: 'Marco de Vries', role: 'Gäste-Erlebnis', bio: 'Marco sorgt dafür, dass jeder Kontaktpunkt premium und persönlich ist.' },
+      ],
+      contact_badge: 'Kontakt',
+      contact_title: 'Wir freuen uns auf ',
+      contact_title_italic: 'Deine Nachricht.',
+      contact_desc: 'Fragen zu unseren Touren? Schreib uns einfach.',
+      contact_phone: 'Telefon',
+      contact_email: 'E-Mail',
+      contact_office: 'Büro',
+      contact_success_title: 'Nachricht gesendet!',
+      contact_success_desc: 'Wir melden uns innerhalb von 24 Stunden.',
+      contact_form_name: 'Name',
+      contact_form_name_placeholder: 'Dein Name',
+      contact_form_email: 'E-Mail',
+      contact_form_email_placeholder: 'du@beispiel.de',
+      contact_form_message: 'Nachricht',
+      contact_form_message_placeholder: 'Wie können wir helfen?',
+      contact_form_submit: 'Nachricht Senden',
+      pickup_title: 'Abholadresse im Hotel',
+      pickup_placeholder: 'Ihr Hotelname oder Adresse'
     }
   },
   tours: {
@@ -90,36 +173,51 @@ export const de = {
       description: 'Zaanse Schans, Edam... Windmühlen und Käse.',
       tag: 'Bestseller',
       duration_val: '6.5h',
-      guide_val: 'Live',
+      guide_val: 'Live Guide',
       cancellation_val: 'Kostenlos < 24h',
       intro: 'Entdecke die wahre Schönheit.',
-      highlights: ['Windmühlen', 'Edam', 'Käse', 'Luxus bus'],
-      included: ['Transport', 'Guide', 'Käse', 'Steuern'],
-      excluded: ['Essen', 'Hotel']
+      highlights: [
+        'Kostenlose Hotel-Abholung inklusive.',
+        'Besuche die historischen Windmühlen von Zaanse Schans.',
+        'Erkunde die charmanten Gassen von Edam.',
+        'Pofessionelle Käseverkostung.'
+      ],
+      included: ['Hotel-Abholung', 'Transport', 'Experten Guide', 'Käseverkostung', 'Steuern'],
+      excluded: ['Essen und Trinkgeld']
     },
     'castles-history': {
       title: 'Schlösser & Geschichte',
       description: 'Muiderslot & Kasteel de Haar.',
       tag: 'All-inclusive',
       duration_val: '6h',
-      guide_val: 'Live',
+      guide_val: 'Live Guide',
       cancellation_val: 'Kostenlos',
       intro: 'Mittelalterliche Reise.',
-      highlights: ['Führung', 'Schloss', 'Lunch', 'Garten'],
-      included: ['Transport', 'Eintritt', 'Guide', 'Lunch'],
-      excluded: ['Einkäufe', 'Trinkgeld']
+      highlights: [
+        'Direkte Hotel-Abholung inklusive.',
+        'Bevorzugter Einlass (Muiderslot).',
+        'Geführte Tour (Kasteel de Haar).',
+        'Spaziergang in monumentalen Gärten.'
+      ],
+      included: ['Hotel-Abholung', 'Transport', 'Eintrittsgelder', 'Historiker Guide', 'Lunch Paket'],
+      excluded: ['Trinkgeld']
     },
     'seasonal-specials': {
       title: 'Frühlings-Special',
       description: 'Keukenhof Felder.',
       tag: 'März - Mai',
       duration_val: '5h',
-      guide_val: 'Live',
+      guide_val: 'Live Guide',
       cancellation_val: 'Nicht erstattbar',
       intro: 'Die schönsten Tulpen.',
-      highlights: ['VIP Zugang', 'Geheime Felder', 'Bilder', 'Geschichte'],
-      included: ['Transport', 'Guide', 'Karte', 'Zutritt'],
-      excluded: ['Essen', 'Hotel']
+      highlights: [
+        'Bequeme Hotel-Abholung.',
+        'VIP Zugang Keukenhof.',
+        'Entdecke geheime Blumenfelder.',
+        'Erfahre alles über den Tulpen-Wahn.'
+      ],
+      included: ['Hotel-Abholung', 'Transport', 'Eintritt Keukenhof', 'Guide', 'Karte'],
+      excluded: ['Essen und Trinkgeld']
     }
   }
 };

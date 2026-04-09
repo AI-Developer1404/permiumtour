@@ -1,14 +1,24 @@
 export const en = {
   global: {
     nav: {
+      home: 'Home',
       tours: 'Tours',
       why_us: 'Why Us',
       routes: 'Routes',
       reviews: 'Reviews',
       book_now: 'Book Now',
+      aboutUs: 'About Us',
     },
     footer: {
       copyright: '© 2026 Premium Small-Group Tours. All rights reserved.'
+    },
+    selection_modal: {
+      badge: 'Reserved for You',
+      title: 'Choose Your ',
+      title_italic: 'Journey',
+      guests_suffix: 'guests',
+      trust_badge: 'Trusted by 1,200+ happy guests',
+      footer_notice: 'All tours include Premium comfort & \n Guaranteed Hotel Pick-up',
     },
     booking: {
       duration: 'Duration',
@@ -17,11 +27,11 @@ export const en = {
       highlights: 'Highlights',
       included: 'Included',
       excluded: 'Excluded',
-      meeting_point: 'Meeting Point (Pick-up)',
+      meeting_point: 'Flexible Pick-up (Hotel/Centraal)',
       from: 'From',
       add_on: 'Add-on Options',
       standard: 'Standard Tour',
-      with_audio: 'With Custom Audio Guide (+€15)',
+      premium_pickup: 'Door-to-door Hotel Pick-up (Included)',
       select_date: 'Select Date',
       time_slot: 'Time Slot',
       select_time: 'Select a time',
@@ -31,7 +41,20 @@ export const en = {
       total: 'Total Price',
       required_fields: 'Please complete all fields to book.',
       book_now: 'Book Now',
-      add_to_cart: 'Add to Cart'
+      add_to_cart: 'Add to Cart',
+      full_name: 'Full Name',
+      email_address: 'Email Address',
+      phone_number: 'Phone Number',
+      special_requests: 'Special Requests',
+      optional: '(optional)',
+      required: '*',
+      processing: 'Processing...',
+      success_title: 'Booking Request Sent!',
+      success_message: 'Thank you, {name}! We\'ll confirm your spot and email you at {email} within 24 hours.',
+      ref_label: 'Your Booking Reference',
+      ref_save: 'Save this reference for your records.',
+      back_to_site: 'Back to Website',
+      free_charge: 'Free of charge',
     }
   },
   pages: {
@@ -39,7 +62,7 @@ export const en = {
       hero_badge: 'Premium Immersive Experience',
       hero_title_1: 'Escape the crowded buses.',
       hero_title_2: 'Experience the real Netherlands.',
-      hero_desc: 'Premium Small-Group Tours (8-16 guests) offering unmatched comfort, flexibility, and personal service directly from Amsterdam.',
+      hero_desc: 'Premium Small-Group Tours (8-16 guests) offering unmatched comfort, flexibility, and personal service directly from your hotel or Amsterdam Centraal.',
       hero_btn_explore: 'Explore Our Tours',
       hero_btn_custom: 'Custom Private Tours',
       
@@ -48,45 +71,107 @@ export const en = {
       values_desc: 'We believe travel should be personal. Our small-group approach allows us to visit places large buses can\'t reach, providing a truly authentic Dutch experience.',
       value_1_title: 'Intimate Groups',
       value_1_desc: 'Limited to 8-16 guests. No crowded buses, just a shared journey with like-minded travelers.',
-      value_2_title: 'Premium Comfort',
-      value_2_desc: 'Travel in spacious, modern 8-16 passenger coaches with comfortable seating, climate control, and large windows for sightseeing.',
+      value_2_title: 'Hotel Pick-up',
+      value_2_desc: 'We collect you directly from your hotel for ultimate convenience. No searching for meeting points early in the morning.',
       value_3_title: 'Tailored Service',
       value_3_desc: 'Flexible itineraries and a welcoming atmosphere from our expert local guides who share the real stories of the Netherlands.',
-
-      tours_subtitle: 'Our Experiences',
-      tours_title_1: 'Curated journeys for the ',
-      tours_title_2: 'modern traveler.',
-      tours_view_all: 'View All Packages',
+      tours_subtitle: 'Our Curated Tours',
+      tours_title_1: 'Experiences for ',
+      tours_title_2: 'every type of traveler.',
+      tours_view_all: 'View All Tours',
       tour_card_guests: '8-16 Guests',
-      tour_card_from: 'Starting from',
-
-      map_subtitle: 'Interactive Routes',
-      map_title_1: 'Map out your ',
-      map_title_2: 'next adventure.',
-      map_desc: 'Visualize your journey from the heart of Amsterdam to the historic windmills of Zaanse Schans and the charming streets of Edam. Our routes are optimized for scenery and comfort.',
-      map_step_1_title: 'Amsterdam Centraal',
-      map_step_1_desc: 'Convenient, welcoming pick-up at our designated central meeting point.',
+      tour_card_from: 'From',
+      map_subtitle: 'Interactive Journeys',
+      map_title_1: 'Plan your ',
+      map_title_2: 'perfect route.',
+      map_desc: 'Explore our most popular tour trajectories in real-time.',
+      map_step_1_title: 'Amsterdam Pickup',
+      map_step_1_desc: 'Meeting at Centraal or directly from your hotel.',
       map_step_2_title: 'Zaanse Schans',
-      map_step_2_desc: 'Historic windmills and traditional crafts.',
-      map_step_3_title: 'Edam',
-      map_step_3_desc: 'World-famous cheese and medieval architecture.',
-      map_widget_placeholder: 'Integration Placeholder',
-      map_widget_desc: 'Interactive Map Experience',
-
+      map_step_2_desc: 'Visit historical windmills and traditional crafts.',
+      map_step_3_title: 'Edam & Beyond',
+      map_step_3_desc: 'Discover the world-famous cheese town.',
+      map_widget_placeholder: 'Route Preview',
+      map_widget_desc: 'Interactive',
       reviews_subtitle: 'Guest Experiences',
-      reviews_title_1: 'Loved by ',
+      reviews_title_1: 'Recommended by ',
       reviews_title_2: 'Travelers',
-      review_1_text: 'The small group size made all the difference. We felt like we were traveling with friends rather than being part of a herd. The Mercedes van was incredibly comfortable!',
+      review_1_text: 'The small group size made all the difference. We saw things the big buses just couldn\'t reach.',
       review_1_role: 'Travel Blogger',
-      review_2_text: 'Our guide was so knowledgeable and flexible. We spent extra time in Edam because we loved it so much. Truly a premium experience.',
-      review_2_role: 'Family Vacation',
-      social_prompt: 'Follow our journey @PremiumToursAMS',
-
+      review_2_text: 'Best way to see Holland in a day. The driver was knowledgeable and the bus was super comfortable.',
+      review_2_role: 'Family of 4',
+      social_prompt: 'Follow our story @PremiumToursAMS',
       cta_title_1: 'Ready for an ',
       cta_title_2: 'unforgettable journey?',
-      cta_desc: 'Join our small groups and discover the hidden beauty of the Netherlands with unmatched comfort and personal service.',
+      cta_desc: 'Ontdek de verborgen schoonheid van Nederland in ultiem comfort.',
       cta_btn_book: 'Book Your Tour Now',
-      cta_btn_private: 'Request Private Itinerary'
+      cta_btn_private: 'Request Private Route'
+    },
+    tours: {
+      hero_badge: 'Boutique Experiences',
+      hero_title: 'Our ',
+      hero_title_italic: 'Journeys',
+      hero_desc: 'Discover our carefully curated selection of premium small-group tours. All journeys include guaranteed hotel pick-up and unparalleled comfort.',
+      card_guests: '8-16 Guests',
+      card_pickup: 'Hotel Pick-up',
+      btn_check: 'Check Availability',
+    },
+    about: {
+      hero_badge: 'Our Story',
+      hero_title: 'About ',
+      hero_title_italic: 'Us',
+      hero_desc: 'We are dedicated to providing the most exclusive and personal tours in the Netherlands. Escape the crowded buses and experience the real country.',
+      
+      stats_guests: 'Happy Guests',
+      stats_rating: 'Average Rating',
+      stats_tours: 'Unique Tours',
+      stats_group: 'Max Group Size',
+      
+      mission_badge: 'Our Mission',
+      mission_desc: 'Travel should be intimate, flexible, and deeply personal.',
+      mission_title: 'An experience that feels like ',
+      mission_title_italic: 'a trip with friends.',
+      mission_p1: 'Our journey started with a simple belief: travel should be intimate, flexible, and personal. That\'s why we limit our groups to 8–16 guests, ensuring you get the attention you deserve.',
+      mission_p2: 'Whether you\'re exploring iconic windmills, historic cities, or hidden gems of the Dutch countryside, we curate an experience that goes far beyond the tourist trail.',
+      
+      features_guides: 'Expert Guides',
+      features_groups: 'Small Groups',
+      features_comfort: 'Premium Comfort',
+      features_rating: '4.9 Rating',
+      
+      milestones: [
+        { year: '2019', title: 'Founded in Amsterdam', desc: 'Started with one van and a passion for showing hidden Holland.' },
+        { year: '2021', title: 'Expanded to 3 Routes', desc: 'Added Castles & Keukenhof season tours after overwhelming demand.' },
+        { year: '2024', title: '1,200+ Happy Guests', desc: 'Achieved a 4.9★ average rating across all major review platforms.' },
+      ],
+      
+      team_badge: 'The Crew',
+      team_title: 'Meet the ',
+      team_title_italic: 'People',
+      team_members: [
+        { name: 'Liam van der Berg', role: 'Founder & Lead Guide', bio: 'Born and raised in Amsterdam, Liam has been exploring Dutch history and culture for over 15 years. His passion is bringing stories to life.' },
+        { name: 'Sophie Janssen', role: 'Senior Tour Guide', bio: 'Historian and language enthusiast, Sophie speaks 4 languages and specialises in the dutch tulip trade and castle history.' },
+        { name: 'Marco de Vries', role: 'Guest Experience Lead', bio: 'Marco ensures every touchpoint — from booking to drop-off — feels effortless, premium, and personal.' },
+      ],
+      
+      contact_badge: 'Get in Touch',
+      contact_title: 'We\'d love to ',
+      contact_title_italic: 'hear from you.',
+      contact_desc: 'Questions about our tours or a custom itinerary request? Send us a message.',
+      contact_phone: 'Phone',
+      contact_email: 'Email',
+      contact_office: 'Office',
+      contact_success_title: 'Message Sent!',
+      contact_success_desc: 'We\'ll get back to you within 24 hours.',
+      contact_form_name: 'Name',
+      contact_form_name_placeholder: 'Your name',
+      contact_form_email: 'Email',
+      contact_form_email_placeholder: 'you@example.com',
+      contact_form_message: 'Message',
+      contact_form_message_placeholder: 'How can we help you?',
+      contact_form_submit: 'Send Message',
+      pickup_title: 'Hotel Pick-up Address',
+      pickup_placeholder: 'Your hotel name or address'
     }
   },
   tours: {
@@ -95,17 +180,17 @@ export const en = {
       description: 'Zaanse Schans, Edam, Volendam & Marken. Windmills, cheese, and traditional fishing villages.',
       tag: 'Most Popular',
       duration_val: '6.5h',
-      guide_val: 'Live / Audio',
+      guide_val: 'Live Guide',
       cancellation_val: 'Free up to 24h',
       intro: 'Experience the profound beauty of the Netherlands with our exclusive premium small-group tour. Travel in ultimate comfort, avoid the massive crowds, and let our expert local guides share the real, authentic stories of these historic locations.',
       highlights: [
+        'Complimentary door-to-door hotel pick-up.',
         'Visit the historic and fully functional windmills of Zaanse Schans.',
         'Explore the charming, untouched medieval streets of Edam.',
-        'Enjoy a professional local cheese tasting experience.',
-        'Travel in luxury via an 8-16 passenger premium coach.'
+        'Enjoy a professional local cheese tasting experience.'
       ],
-      included: ['Luxury transport', 'Expert local guide', 'Cheese tasting', 'All taxes & fees'],
-      excluded: ['Lunch & Gratuities', 'Hotel pickup']
+      included: ['Hotel pick-up & drop-off', 'Luxury transport', 'Expert local guide', 'Cheese tasting', 'All taxes & fees'],
+      excluded: ['Lunch & Gratuities']
     },
     'castles-history': {
       title: 'Castles & History',
@@ -116,29 +201,29 @@ export const en = {
       cancellation_val: 'Free up to 24h',
       intro: 'Dive deep into the medieval past of the Netherlands. Walk through the imposing halls of Muiderslot and marvel at the fairytale beauty of Kasteel de Haar in this fully guided historical journey.',
       highlights: [
+        'Direct hotel pick-up included.',
         'Skip-the-line access to Amsterdam Castle Muiderslot.',
         'Guided interior tour of the magnificent Kasteel de Haar.',
-        'Walk through perfectly preserved monumental gardens.',
-        'Enjoy a royal lunch in castle surroundings.'
+        'Walk through perfectly preserved monumental gardens.'
       ],
-      included: ['Luxury transport', 'Castle entrance fees', 'Expert historian guide', 'Royal lunch box'],
-      excluded: ['Gratuities', 'Personal souvenirs']
+      included: ['Hotel pick-up & drop-off', 'Luxury transport', 'Castle entrance fees', 'Expert historian guide', 'Royal lunch box'],
+      excluded: ['Gratuities']
     },
     'seasonal-specials': {
       title: 'Seasonal Specials',
       description: 'Keukenhof & Tulip Fields. A vibrant explosion of color in the world\'s most beautiful spring garden.',
       tag: 'March - May',
       duration_val: '5h',
-      guide_val: 'Live / Audio',
+      guide_val: 'Live Guide',
       cancellation_val: 'Non-refundable',
       intro: 'Witness the breathtaking beauty of over 7 million tulips in bloom. We take you away from the massive crowds to secret flower fields and guarantee immediate entry to the world-famous Keukenhof gardens.',
       highlights: [
+        'Convenient hotel pick-up service.',
         'Skip-the-line VIP access to Keukenhof.',
         'Explore secret flower fields off the beaten path.',
-        'Learn the history of the Dutch tulip mania.',
-        'Plenty of free time for photography.'
+        'Learn the history of the Dutch tulip mania.'
       ],
-      included: ['Premium transport', 'Keukenhof entrance ticket', 'Local field guide', 'Spring map'],
+      included: ['Hotel pick-up & drop-off', 'Premium transport', 'Keukenhof entrance ticket', 'Local field guide', 'Spring map'],
       excluded: ['Food & drinks', 'Gratuities']
     }
   }

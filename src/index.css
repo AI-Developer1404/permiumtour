@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Playfair Display", serif;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bodoni Moda", serif;
   
   --color-primary: #0EA5E9;
   --color-secondary: #38BDF8;
@@ -11,21 +11,70 @@
   --color-cta-hover: #EA580C;
   --color-bg: #F0F9FF;
   --color-text-main: #0C4A6E;
-  
   --color-surface-dark: #082F49;
+  --color-surface-deeper: #080c10;
+  --color-gold: #CA8A04;
+  --color-gold-light: #FDE68A;
+  --color-luminous: rgba(14,165,233,0.18);
 }
 
 @layer base {
   body {
     @apply bg-bg text-text-main antialiased selection:bg-primary selection:text-white;
+    font-feature-settings: "kern" 1, "liga" 1;
   }
 }
 
 @layer utilities {
+  /* ── Legacy (kept for compatibility) ───────────────────────────── */
   .glass-effect {
-    @apply bg-white/70 backdrop-blur-2xl border border-white/80 shadow-[0_8px_32px_0_rgba(14,165,233,0.1)];
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(40px) saturate(180%);
+    -webkit-backdrop-filter: blur(40px) saturate(180%);
+    border: 1px solid rgba(255,255,255,0.75);
+    box-shadow: 0 8px 32px rgba(14,165,233,0.08), inset 0 1px 0 rgba(255,255,255,0.9);
   }
   
+  /* ── True VisionOS-style glass panel ───────────────────────────── */
+  .glass-panel {
+    background: rgba(255,255,255,0.52);
+    backdrop-filter: blur(50px) saturate(200%);
+    -webkit-backdrop-filter: blur(50px) saturate(200%);
+    border: 1px solid rgba(255,255,255,0.78);
+    box-shadow:
+      0 2px 0 inset rgba(255,255,255,0.95),
+      0 20px 60px rgba(14,165,233,0.08),
+      0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  /* ── Booking widget glass (deeper frost) ───────────────────────── */
+  .glass-widget {
+    background: rgba(255,255,255,0.62);
+    backdrop-filter: blur(60px) saturate(220%);
+    -webkit-backdrop-filter: blur(60px) saturate(220%);
+    border: 1px solid rgba(255,255,255,0.82);
+    box-shadow:
+      0 2px 0 inset rgba(255,255,255,1),
+      0 32px 80px rgba(14,165,233,0.1),
+      0 8px 24px rgba(0,0,0,0.05);
+  }
+
+  /* ── Glass input field ─────────────────────────────────────────── */
+  .glass-input {
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.7);
+    transition: all 0.2s ease;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.04);
+  }
+  .glass-input:focus {
+    background: rgba(255,255,255,0.72);
+    border-color: rgba(14,165,233,0.6);
+    box-shadow: 0 0 0 3px rgba(14,165,233,0.12), inset 0 1px 2px rgba(0,0,0,0.04);
+    outline: none;
+  }
+
   .glass-dark {
     @apply bg-surface-dark/80 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)];
   }
@@ -34,19 +83,69 @@
     @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-secondary;
   }
 
+  /* ── Buttons ───────────────────────────────────────────────────── */
   .btn-primary {
-    @apply relative overflow-hidden bg-cta text-white transition-all duration-300 hover:bg-cta-hover hover:-translate-y-1 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta cursor-pointer;
+    @apply relative overflow-hidden text-white transition-all duration-300 cursor-pointer;
+    background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+    box-shadow: 0 4px 16px rgba(249,115,22,0.25);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(249,115,22,0.4), 0 0 0 1px rgba(249,115,22,0.2);
+  }
+  .btn-primary:focus-visible {
+    outline: 2px solid #F97316;
+    outline-offset: 2px;
   }
 
   .btn-outline {
     @apply relative overflow-hidden bg-transparent border-2 border-primary text-primary transition-all duration-300 hover:bg-primary hover:text-white hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary cursor-pointer;
   }
+
+  /* ── Card shimmer on hover ─────────────────────────────────────── */
+  .card-glass {
+    background: rgba(255,255,255,0.58);
+    backdrop-filter: blur(32px) saturate(180%);
+    -webkit-backdrop-filter: blur(32px) saturate(180%);
+    border: 1px solid rgba(255,255,255,0.75);
+    box-shadow: 0 4px 24px rgba(14,165,233,0.06), 0 1px 0 inset rgba(255,255,255,0.9);
+    transition: all 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .card-glass:hover {
+    background: rgba(255,255,255,0.72);
+    border-color: rgba(255,255,255,0.92);
+    box-shadow: 0 20px 60px rgba(14,165,233,0.14), 0 4px 12px rgba(0,0,0,0.05), 0 1px 0 inset rgba(255,255,255,1);
+    transform: translateY(-4px);
+  }
+
+  /* ── Floating navbar pill ──────────────────────────────────────── */
+  .navbar-glass {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(40px) saturate(180%);
+    -webkit-backdrop-filter: blur(40px) saturate(180%);
+    border: 1px solid rgba(255,255,255,0.8);
+    box-shadow: 0 4px 24px rgba(14,165,233,0.1), 0 1px 0 inset rgba(255,255,255,0.95);
+  }
+
+  /* ── Section divider ───────────────────────────────────────────── */
+  .section-alt {
+    background: rgba(248,250,255,1);
+  }
+
+  .luminous-badge {
+    background: rgba(255,255,255,0.22);
+    backdrop-filter: blur(20px) saturate(150%);
+    -webkit-backdrop-filter: blur(20px) saturate(150%);
+    border: 1px solid rgba(255,255,255,0.45);
+    box-shadow: 0 2px 12px rgba(14,165,233,0.2);
+  }
 }
 
+/* ── Keyframes ─────────────────────────────────────────────────────── */
 @keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-8px) rotate(0.5deg); }
+  66% { transform: translateY(-4px) rotate(-0.5deg); }
 }
 
 @keyframes gradient-flow {
@@ -55,27 +154,130 @@
   100% { background-position: 0% 50%; }
 }
 
-.animate-float {
-  animation: float 6s ease-in-out infinite;
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(249,115,22,0.25); }
+  50% { box-shadow: 0 4px 32px rgba(249,115,22,0.5), 0 0 60px rgba(249,115,22,0.15); }
 }
 
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee-slow {
+  animation: marquee 50s linear infinite;
+}
+
+/* Giant editorial type scale */
+.text-editorial {
+  font-size: clamp(3.2rem, 7vw, 7.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+/* Hairline gold rule */
+.rule-gold {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #CA8A04 20%, #CA8A04 80%, transparent);
+  opacity: 0.6;
+}
+
+/* Dark glass on deep surface */
+.glass-dark-deep {
+  background: rgba(8, 12, 16, 0.75);
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 32px 80px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* Ghost giant number (editorial depth) */
+.ghost-number {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(8rem, 20vw, 22rem);
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255,255,255,0.06);
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.05em;
+}
+
+.ghost-number-light {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(8rem, 20vw, 22rem);
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(12, 74, 110, 0.04);
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.05em;
+}
+
+.luminous-badge-light {
+  background: rgba(14, 165, 233, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(14, 165, 233, 0.15);
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.05);
+}
+
+@keyframes aurora-drift {
+  0% { transform: scale(1) translate(0%, 0%); opacity: 0.6; }
+  33% { transform: scale(1.05) translate(2%, -1%); opacity: 0.8; }
+  66% { transform: scale(0.98) translate(-1%, 2%); opacity: 0.65; }
+  100% { transform: scale(1) translate(0%, 0%); opacity: 0.6; }
+}
+
+.animate-float {
+  animation: float 8s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 2.5s ease-in-out infinite;
+}
+
+/* ── Aurora backgrounds ────────────────────────────────────────────── */
 .bg-aurora {
   background: 
-    radial-gradient(100% 100% at 0% 0%, rgba(14, 165, 233, 0.15) 0%, transparent 50%),
-    radial-gradient(100% 100% at 100% 0%, rgba(56, 189, 248, 0.15) 0%, transparent 50%),
-    radial-gradient(100% 100% at 100% 100%, rgba(2, 132, 199, 0.1) 0%, transparent 50%),
-    radial-gradient(100% 100% at 0% 100%, #F0F9FF 0%, transparent 50%);
+    radial-gradient(ellipse 80% 60% at 10% 10%, rgba(14, 165, 233, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 90% 5%, rgba(56, 189, 248, 0.15) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 50% at 50% 100%, rgba(2, 132, 199, 0.1) 0%, transparent 60%),
+    #F0F9FF;
   background-size: 200% 200%;
-  animation: gradient-flow 15s ease infinite;
-  background-color: #F0F9FF;
+  animation: gradient-flow 20s ease infinite;
 }
 
 .bg-aurora-dark {
   background: 
-    radial-gradient(100% 100% at 0% 0%, rgba(14, 165, 233, 0.3) 0%, transparent 50%),
-    radial-gradient(100% 100% at 100% 0%, rgba(56, 189, 248, 0.2) 0%, transparent 50%),
-    radial-gradient(100% 100% at 100% 100%, #082F49 0%, transparent 50%);
+    radial-gradient(ellipse 70% 50% at 0% 0%, rgba(14, 165, 233, 0.35) 0%, transparent 55%),
+    radial-gradient(ellipse 80% 60% at 100% 0%, rgba(56, 189, 248, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 70% at 50% 100%, rgba(56, 189, 248, 0.15) 0%, transparent 60%),
+    #082F49;
   background-size: 200% 200%;
   animation: gradient-flow 15s ease infinite;
-  background-color: #082F49;
+}
+
+/* ── Noise grain texture overlay (CSS only) ────────────────────────── */
+.grain-overlay {
+  position: relative;
+}
+.grain-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 128px 128px;
+  z-index: 0;
 }

@@ -1,14 +1,24 @@
 export const nl = {
   global: {
     nav: {
+      home: 'Home',
       tours: 'Tours',
       why_us: 'Waarom Wij',
       routes: 'Routes',
       reviews: 'Recensies',
       book_now: 'Boek Nu',
+      aboutUs: 'Over Ons',
     },
     footer: {
       copyright: '© 2026 Premium Small-Group Tours. Alle rechten voorbehouden.'
+    },
+    selection_modal: {
+      badge: 'Voor Jou Gereserveerd',
+      title: 'Kies Je ',
+      title_italic: 'Reis',
+      guests_suffix: 'gasten',
+      trust_badge: 'Vertrouwd door 1.200+ tevreden gasten',
+      footer_notice: 'Alle tours zijn inclusief Premium comfort & \n Gegarandeerde Hotel Pick-up',
     },
     booking: {
       duration: 'Duur',
@@ -17,11 +27,11 @@ export const nl = {
       highlights: 'Hoogtepunten',
       included: 'Inbegrepen',
       excluded: 'Niet inbegrepen',
-      meeting_point: 'Verzamelpunt (Pick-up)',
+      meeting_point: 'Flexibele Pick-up (Hotel/Centraal)',
       from: 'Vanaf',
       add_on: 'Extra Opties',
       standard: 'Standaard Tour',
-      with_audio: 'Met Custom Audio Gids (+€15)',
+      premium_pickup: 'Deur-tot-deur Hotel Pick-up (Inbegrepen)',
       select_date: 'Selecteer Datum',
       time_slot: 'Tijdslot',
       select_time: 'Kies een tijd',
@@ -31,7 +41,20 @@ export const nl = {
       total: 'Totaalprijs',
       required_fields: 'Vul alle velden in om te boeken.',
       book_now: 'Boek Nu',
-      add_to_cart: 'In Winkelmand'
+      add_to_cart: 'In Winkelmand',
+      full_name: 'Volledige Naam',
+      email_address: 'E-mailadres',
+      phone_number: 'Telefoonnummer',
+      special_requests: 'Speciale Verzoeken',
+      optional: '(optioneel)',
+      required: '*',
+      processing: 'Verwerken...',
+      success_title: 'Boekingsverzoek Verzonden!',
+      success_message: 'Bedankt, {name}! We bevestigen uw plek en mailen u op {email} binnen 24 uur.',
+      ref_label: 'Uw Boekingsreferentie',
+      ref_save: 'Bewaar deze referentie voor uw administratie.',
+      back_to_site: 'Terug naar Website',
+      free_charge: 'Gratis',
     }
   },
   pages: {
@@ -39,7 +62,7 @@ export const nl = {
       hero_badge: 'Premium Immersive Ervaring',
       hero_title_1: 'Ontsnap aan volle bussen.',
       hero_title_2: 'Ervaar het échte Nederland.',
-      hero_desc: 'Premium kleine groeptours (8-16 gasten) bieden in ultiem comfort en persoonlijke service de beste plekken direct vanuit Amsterdam.',
+      hero_desc: 'Premium kleine groeptours (8-16 gasten) bieden in ultiem comfort en persoonlijke service de beste plekken, direct vanaf je hotel of Amsterdam Centraal.',
       hero_btn_explore: 'Ontdek Onze Tours',
       hero_btn_custom: 'Privétours op Maat',
       
@@ -48,45 +71,107 @@ export const nl = {
       values_desc: 'Wij geloven dat reizen persoonlijk moet zijn. Onze kleine groepen komen op plekken waar grote bussen niet kunnen komen voor een echt authentieke ervaring.',
       value_1_title: 'Intieme Groepen',
       value_1_desc: 'Maximaal 8-16 gasten. Geen overvolle bussen, maar een gedeelde reis met gelijkgestemden.',
-      value_2_title: 'Premium Comfort',
-      value_2_desc: 'Reis in ruime, moderne touringcars met comfortabele stoelen, climate control en grote ramen.',
+      value_2_title: 'Hotel Pick-up',
+      value_2_desc: 'We halen je direct op bij je hotel voor ultiem gemak. Geen gezocht naar verzamelpunten vroeg in de ochtend.',
       value_3_title: 'Persoonlijke Service',
       value_3_desc: 'Flexibele routes en een warme sfeer dankzij onze deskundige lokale gidsen.',
-
-      tours_subtitle: 'Onze Ervaringen',
-      tours_title_1: 'Zorgvuldig samengestelde reizen voor de ',
-      tours_title_2: 'moderne reiziger.',
-      tours_view_all: 'Bekijk Alle Pakketten',
+      tours_subtitle: 'Onze Samengestelde Tours',
+      tours_title_1: 'Ervaringen voor ',
+      tours_title_2: 'elk type reiziger.',
+      tours_view_all: 'Bekijk Alle Tours',
       tour_card_guests: '8-16 Gasten',
       tour_card_from: 'Vanaf',
-
-      map_subtitle: 'Interactieve Routes',
-      map_title_1: 'Stippel je ',
-      map_title_2: 'volgende avontuur uit.',
-      map_desc: 'Visualiseer je reis van het hart van Amsterdam naar de historische molens en meer.',
-      map_step_1_title: 'Amsterdam Centraal',
-      map_step_1_desc: 'Handig en makkelijk ontmoetingspunt.',
+      map_subtitle: 'Interactieve Reizen',
+      map_title_1: 'Plan je ',
+      map_title_2: 'perfecte route.',
+      map_desc: 'Ontdek onze meest populaire tour trajecten in real-time.',
+      map_step_1_title: 'Amsterdam Pickup',
+      map_step_1_desc: 'Ontmoeting op Centraal of direct bij je hotel.',
       map_step_2_title: 'Zaanse Schans',
-      map_step_2_desc: 'Historische molens en ambachten.',
-      map_step_3_title: 'Edam',
-      map_step_3_desc: 'Wereldberoemde kaas en middeleeuwse straten.',
-      map_widget_placeholder: 'Integratie Tijdelijke Aanduiding',
-      map_widget_desc: 'Interactieve Kaart Ervaring',
-
-      reviews_subtitle: 'Gastervaringen',
-      reviews_title_1: 'Geliefd door ',
+      map_step_2_desc: 'Bezoek historische molens en traditionele ambachten.',
+      map_step_3_title: 'Edam & Verder',
+      map_step_3_desc: 'Ontdek het wereldberoemde kaasstadje.',
+      map_widget_placeholder: 'Route Preview',
+      map_widget_desc: 'Interactief',
+      reviews_subtitle: 'Gast Ervaringen',
+      reviews_title_1: 'Aanbevolen door ',
       reviews_title_2: 'Reizigers',
-      review_1_text: 'De kleine groepsgrootte maakte echt het verschil. We hadden het gevoel met vrienden te reizen. De Mercedes bus was ongelooflijk comfortabel!',
+      review_1_text: 'De kleine groepsgrootte maakte echt het verschil. We zagen dingen waar de grote bussen gewoon niet bij konden.',
       review_1_role: 'Reisblogger',
-      review_2_text: 'Onze gids was ontzettend flexibel. We konden extra tijd in Edam doorbrengen omdat we het zo mooi vonden. Een premium ervaring.',
-      review_2_role: 'Familievakantie',
-      social_prompt: 'Volg onze reis op @PremiumToursAMS',
-
+      review_2_text: 'Beste manier om Holland in een dag te zien. De gids was deskundig en de bus was super comfortabel.',
+      review_2_role: 'Familie van 4',
+      social_prompt: 'Volg ons verhaal @PremiumToursAMS',
       cta_title_1: 'Klaar voor een ',
       cta_title_2: 'onvergetelijke reis?',
       cta_desc: 'Ontdek de verborgen schoonheid van Nederland in ultiem comfort.',
       cta_btn_book: 'Boek Nu Je Tour',
       cta_btn_private: 'Vraag Privéroute Aan'
+    },
+    tours: {
+      hero_badge: 'Boutique Ervaringen',
+      hero_title: 'Onze ',
+      hero_title_italic: 'Reizen',
+      hero_desc: 'Ontdek onze zorgvuldig samengestelde selectie van premium kleine groeptours. Alle reizen zijn inclusief gegarandeerde hotel pick-up en ongeëvenaard comfort.',
+      card_guests: '8-16 Gasten',
+      card_pickup: 'Hotel Pick-up',
+      btn_check: 'Bekijk Beschikbaarheid',
+    },
+    about: {
+      hero_badge: 'Ons Verhaal',
+      hero_title: 'Over ',
+      hero_title_italic: 'Ons',
+      hero_desc: 'Wij zijn toegewijd aan het bieden van de meest exclusieve en persoonlijke tours in Nederland. Ontsnap aan de drukke bussen en ervaar het echte land.',
+      
+      stats_guests: 'Tevreden Gasten',
+      stats_rating: 'Gemiddelde Score',
+      stats_tours: 'Unieke Tours',
+      stats_group: 'Max Groepsgrootte',
+      
+      mission_badge: 'Onze Missie',
+      mission_desc: 'Reizen moet intiem, flexibel en diep persoonlijk zijn.',
+      mission_title: 'Een ervaring die voelt als ',
+      mission_title_italic: 'een reis met vrienden.',
+      mission_p1: 'Onze reis begon met een simpele overtuiging: reizen moet intiem, flexibel en persoonlijk zijn. Daarom beperken we onze groepen tot 8-16 gasten, zodat u de aandacht krijgt die u verdient.',
+      mission_p2: 'Of u nu iconische molens, historische steden of verborgen parels van het Nederlandse platteland verkent, wij stellen een ervaring samen die ver buiten de toeristische paden gaat.',
+      
+      features_guides: 'Expert Gidsen',
+      features_groups: 'Kleine Groepen',
+      features_comfort: 'Premium Comfort',
+      features_rating: '4.9 Score',
+      
+      milestones: [
+        { year: '2019', title: 'Opgericht in Amsterdam', desc: 'Begonnen met één busje en een passie voor het laten zien van verborgen Holland.' },
+        { year: '2021', title: 'Uitgebreid naar 3 Routes', desc: 'Kastelen & Keukenhof seizoens-tours toegevoegd na overweldigende vraag.' },
+        { year: '2024', title: '1.200+ Tevreden Gasten', desc: 'Een gemiddelde score van 4.9★ behaald op alle grote reviewplatforms.' },
+      ],
+      
+      team_badge: 'De Crew',
+      team_title: 'Ontmoet de ',
+      team_title_italic: 'Mensen',
+      team_members: [
+        { name: 'Liam van der Berg', role: 'Oprichter & Hoofdgids', bio: 'Geboren en getogen in Amsterdam, Liam verkent de Nederlandse geschiedenis en cultuur al meer dan 15 jaar.' },
+        { name: 'Sophie Janssen', role: 'Senior Tourgids', bio: 'Historicus en taalliefhebber, Sophie spreekt 4 talen en is gespecialiseerd in de Nederlandse tulpenhandel.' },
+        { name: 'Marco de Vries', role: 'Gastbeleving Lead', bio: 'Marco zorgt ervoor dat elk contactpunt — van boeking tot afzet — moeiteloos, premium en persoonlijk aanvoelt.' },
+      ],
+      
+      contact_badge: 'Neem Contact Op',
+      contact_title: 'We horen graag ',
+      contact_title_italic: 'van u.',
+      contact_desc: 'Vragen over onze tours of een verzoek voor een privétour op maat? Stuur ons een bericht.',
+      contact_phone: 'Telefoon',
+      contact_email: 'E-mail',
+      contact_office: 'Kantoor',
+      contact_success_title: 'Bericht Verzonden!',
+      contact_success_desc: 'We nemen binnen 24 uur contact met u op.',
+      contact_form_name: 'Naam',
+      contact_form_name_placeholder: 'Uw naam',
+      contact_form_email: 'E-mail',
+      contact_form_email_placeholder: 'u@voorbeeld.nl',
+      contact_form_message: 'Bericht',
+      contact_form_message_placeholder: 'Hoe kunnen we u helpen?',
+      contact_form_submit: 'Verstuur Bericht',
+      pickup_title: 'Hotel Pick-up Adres',
+      pickup_placeholder: 'Uw hotelnaam of adres'
     }
   },
   tours: {
@@ -95,17 +180,17 @@ export const nl = {
       description: 'Zaanse Schans, Edam, Volendam & Marken. Molens, kaas en vissersdorpen.',
       tag: 'Meest Populair',
       duration_val: '6.5u',
-      guide_val: 'Live / Audio',
+      guide_val: 'Live Gids',
       cancellation_val: 'Gratis tot 24u',
       intro: 'Ervaar de ongekende schoonheid van Nederland met onze exclusieve kleine-groep tour. Reis in ultiem comfort en ontwijk de grote massa.',
       highlights: [
-        'Bezoek historische molens.',
-        'Verken charmante straten in Edam.',
-        'Geniet van professionele kaasproeverij.',
-        'Luxe vervoer.'
+        'Gratis deur-tot-deur hotel pick-up service.',
+        'Bezoek de historische en werkende molens van de Zaanse Schans.',
+        'Verken de charmante middeleeuwse straten van Edam.',
+        'Geniet van een professionele lokale kaasproeverij.'
       ],
-      included: ['Luxe vervoer', 'Lokale gids', 'Kaasproeverij', 'Belastingen'],
-      excluded: ['Lunch & Fooien', 'Hotel pick-up']
+      included: ['Hotel pick-up & drop-off', 'Luxe vervoer', 'Lokale gids', 'Kaasproeverij', 'Belastingen'],
+      excluded: ['Lunch & Fooien']
     },
     'castles-history': {
       title: 'Kastelen & Historie',
@@ -116,29 +201,29 @@ export const nl = {
       cancellation_val: 'Gratis tot 24u',
       intro: 'Duik diep in het middeleeuwse verleden van Nederland in complete luxe.',
       highlights: [
-        'Skip-the-line toegang.',
-        'Rondleiding over kasteeldomein.',
-        'Monuments tuinen.',
-        'Koninklijke lunch.'
+        'Directe hotel pick-up inbegrepen.',
+        'Skip-the-line toegang tot het Muiderslot.',
+        'Rondleiding door het prachtige Kasteel de Haar.',
+        'Wandeling door perfect onderhouden monumentale tuinen.'
       ],
-      included: ['Vervoer', 'Entree tickets', 'Historicus gids', 'Lunch'],
-      excluded: ['Fooien', 'Souvenirs']
+      included: ['Hotel pick-up & drop-off', 'Vervoer', 'Entree tickets', 'Historicus gids', 'Koninklijke lunch'],
+      excluded: ['Fooien']
     },
     'seasonal-specials': {
       title: 'Seizoens Specials',
       description: 'Keukenhof & Tulpenvelden.',
       tag: 'Maart - Mei',
       duration_val: '5u',
-      guide_val: 'Live / Audio',
+      guide_val: 'Live Gids',
       cancellation_val: 'Niet-restitueerbaar',
       intro: 'Aanschouw miljoenen bloeiende tulpen.',
       highlights: [
-        'VIP Keukenhof.',
-        'Geheime bloemenvelden.',
-        'Historie van tulpenmania.',
-        'Vrije tijd voor foto\'s.'
+        'Gemakkelijke hotel pick-up service.',
+        'VIP Keukenhof toegang (skip-the-line).',
+        'Verken geheime bloemenvelden buiten de gebaande paden.',
+        'Leer alles over de geschiedenis van de tulpenmania.'
       ],
-      included: ['Vervoer', 'Ticket Keukenhof', 'Veldgids', 'Kaart'],
+      included: ['Hotel pick-up & drop-off', 'Vervoer', 'Ticket Keukenhof', 'Veldgids', 'Kaart'],
       excluded: ['Eten & drinken', 'Fooien']
     }
   }
